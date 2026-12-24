@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- `foxstash-core` 0.3 to 0.9. Rust 1.95 is the new minimum.
+- **Stores saved by `PersistentFoxstashCoreAdapter` with foxstash 0.3 do not open.** Opening one returns an error that
+  says the checkpoint is from an older version; the files are not changed. The adapter has not been in a release yet.
+
 ## [0.2.1] - 2026-02-13
 
 ### Added
